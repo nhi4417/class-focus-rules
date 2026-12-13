@@ -1,6 +1,6 @@
 {
-  "version": "0.0.7",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.7/ClassFocus.exe",
-  "sha256": "77476ee22b4ece926186f9e6c99bad8c60e9c39d9f183aa31e3bf786d56d3977",
-  "notes": "Update check at startup and from the three-dot menu only; no periodic polling."
+  "version": "0.0.8",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.8/ClassFocus.exe",
+  "sha256": "56bd2a8192cdaaea47e5e895af9ec800e694ec1d383d870a3639dee12435866e",
+  "notes": "C++ app moved under cpp/ in the class-focus repo; the Go host was removed. About no longer prints the repository URL."
 }
