@@ -1,6 +1,6 @@
 {
-  "version": "0.0.6",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.6/ClassFocus.exe",
-  "sha256": "39cfb4e6aebd9288f9ec7c32bbbbaaa30b726e5a0529e9e0472101e54a7a876d",
-  "notes": "Periodic update check every 10 minutes and a Check for updates item in the menu."
+  "version": "0.0.7",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.7/ClassFocus.exe",
+  "sha256": "77476ee22b4ece926186f9e6c99bad8c60e9c39d9f183aa31e3bf786d56d3977",
+  "notes": "Update check at startup and from the three-dot menu only; no periodic polling."
 }
