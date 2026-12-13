@@ -1,6 +1,6 @@
 {
-  "version": "0.0.2",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/cpp-v0.0.2/ClassFocus.exe",
-  "sha256": "b7d82858f673ae7e136222764039f4fbf5ec6b812013b2dc9106915e8a088c94",
-  "notes": "Reaction timing: wait 5s after losing focus, then one reaction every 2s while away."
+  "version": "0.0.3",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/cpp-v0.0.3/ClassFocus.exe",
+  "sha256": "02e69f8601a3e65e6eff3cc7ba106a8bd515a75faa69ed7a6ac576566c289ea6",
+  "notes": "Navigation is no longer host-restricted: Google sign-in and verification flows work. New windows and tabs remain blocked. Camera and microphone are allowed on Google hosts."
 }
