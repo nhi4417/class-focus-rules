@@ -1,6 +1,6 @@
 {
-  "version": "0.1.9",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.1.9/class-focus.exe",
-  "sha256": "356ba425feeb4549f4d7b58677d8622c87cb5485a27ea2168e65752c3d603b72",
-  "notes": "Browser-style toolbar: Classroom home icon, pill address bar with lock, refresh. No back/forward. Hidden inside a meeting."
+  "version": "0.1.10",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.1.10/class-focus.exe",
+  "sha256": "dc57f7cff720de5a2b5c30278676d54749341a2cb59b4d961ee8ce4502c53b22",
+  "notes": "Reaction click uses a full pointer sequence; the picker accepts image-based emoji; failures are logged with the real aria-labels."
 }
