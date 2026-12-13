@@ -1,6 +1,6 @@
 {
-  "version": "0.0.22",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.22/ClassFocus.exe",
-  "sha256": "e6ebc94821b1994e9877ec56a3dd328896608b187f2d558b49186c3938bab7f3",
-  "notes": "English, Vietnamese, Japanese and Chinese UI with a Language menu. Translations live in the signed rules (ui.json), so adding a language no longer needs an app update. The update channel is now latest.json."
+  "version": "0.0.23",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.23/ClassFocus.exe",
+  "sha256": "25f71c26170641907eb4730c8a562de766c3de99b7a21f51b26cbbc2e6bf93be",
+  "notes": "Windowed mode now runs the same reaction timing as away: 5 seconds of grace, then one reaction every 2 seconds. English, Vietnamese, Japanese and Chinese UI with a Language menu; translations live in the signed rules."
 }
