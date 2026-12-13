@@ -1,6 +1,6 @@
 {
-  "version": "0.0.23",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.23/ClassFocus.exe",
-  "sha256": "25f71c26170641907eb4730c8a562de766c3de99b7a21f51b26cbbc2e6bf93be",
-  "notes": "Windowed mode now runs the same reaction timing as away: 5 seconds of grace, then one reaction every 2 seconds. English, Vietnamese, Japanese and Chinese UI with a Language menu; translations live in the signed rules."
+  "version": "0.0.24",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.24/ClassFocus.exe",
+  "sha256": "6624d5f8bf84acb265c16990dfd622e6cf7cbe38dc6f4e0645d09d2200926d93",
+  "notes": "Pick the chosen reaction by its emoji glyph (Meet labels the picker buttons with the emoji itself) and keep the host bridge working when window.chrome appears after document start."
 }
