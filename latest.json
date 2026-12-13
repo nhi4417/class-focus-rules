@@ -1,6 +1,6 @@
 {
-  "version": "0.1.1",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.1.1/class-focus.exe",
-  "sha256": "e6a834aeac1f7c2c9edbc5bc6586e27d8be8c1dca1b45f1979edce9c6e323abe",
-  "notes": "Join a specific Meet link from the command line; Classroom and Docs stay allowed."
+  "version": "0.1.2",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.1.2/class-focus.exe",
+  "sha256": "e12d87e83fc3fd10bd0b0ef6f87fa13164ec8523109480c59a079d3ee647c5a2",
+  "notes": "Classroom is the default page. Paste a Meet or Classroom link from the Open link box; the host enforces the allowlist."
 }
