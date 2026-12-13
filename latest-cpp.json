@@ -1,6 +1,6 @@
 {
-  "version": "0.0.19",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.19/ClassFocus.exe",
-  "sha256": "15a403eb3f739021342c19fdeb71691e0809c6570cd87cc2db4e97dcda7e76bf",
-  "notes": "Cache the WebView2 host object at document start so Google pages cannot break reports, and log a raw postMessage round trip plus the previous reaction outcome."
+  "version": "0.0.20",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.20/ClassFocus.exe",
+  "sha256": "7bea291b93aae1dd29b3d9e6646eb43ff4701c10f06cae7c06f64d19d5ef95b4",
+  "notes": "Restore the reaction picker fallback used by the Go build (first safe button in the picker) and log the picker labels when no emoji matches."
 }
