@@ -1,6 +1,6 @@
 {
-  "version": "0.1.6",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.1.6/class-focus.exe",
-  "sha256": "b494bb7f227d14c43516e4a1ab39f73ae09e87a164c473dff9e22e452c46bd5a",
-  "notes": "Reaction lookup is bilingual and logs the visible labels when it fails, so a broken selector can be fixed quickly."
+  "version": "0.1.7",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.1.7/class-focus.exe",
+  "sha256": "6a75b4ea5b3c07a638d6f3d8d05f43c9c6ca50f76da534afcf4d38f0cd3c4cec",
+  "notes": "Navigation buttons moved to the left edge so they no longer cover Meet controls."
 }
