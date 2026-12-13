@@ -1,6 +1,6 @@
 {
-  "version": "0.1.2",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.1.2/class-focus.exe",
-  "sha256": "e12d87e83fc3fd10bd0b0ef6f87fa13164ec8523109480c59a079d3ee647c5a2",
-  "notes": "Classroom is the default page. Paste a Meet or Classroom link from the Open link box; the host enforces the allowlist."
+  "version": "0.1.3",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.1.3/class-focus.exe",
+  "sha256": "97d86c33495d170ae69718be2ee58b6e2d622f7ad4c94804982c2fed21aeb9e6",
+  "notes": "No console window. Chalkboard icon. Reactions only inside a meeting."
 }
