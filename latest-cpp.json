@@ -1,6 +1,6 @@
 {
-  "version": "0.0.3",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/cpp-v0.0.3/ClassFocus.exe",
-  "sha256": "02e69f8601a3e65e6eff3cc7ba106a8bd515a75faa69ed7a6ac576566c289ea6",
-  "notes": "Navigation is no longer host-restricted: Google sign-in and verification flows work. New windows and tabs remain blocked. Camera and microphone are allowed on Google hosts."
+  "version": "0.0.4",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/cpp-v0.0.4/ClassFocus.exe",
+  "sha256": "278dbb98a14121c163e173a19b07fc4fbfb06acc7bac4d09fda74eb5df76cc41",
+  "notes": "The watermark patch now runs only on meet.google.com, so Google account verification and selfie capture use the raw camera."
 }
