@@ -1,6 +1,6 @@
 {
-  "version": "0.0.25",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.25/ClassFocus.exe",
-  "sha256": "38dbf494ba6bda3859d4830aa8b5fb68252e15b77a3104413a54fc83b05d2608",
-  "notes": "A full coloured frame and a larger session badge in the outgoing camera, so the teacher can tell the student is using Class Focus rather than a plain browser."
+  "version": "0.0.26",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.26/ClassFocus.exe",
+  "sha256": "1b476050cf2a7120b81294e2c91b4c178b2e0da2bfdfeb7211bbc95be1572e2f",
+  "notes": "Remove the temporary per-tick reaction diagnostics. The camera frame and session badge remain the app-usage signal."
 }
