@@ -1,6 +1,6 @@
 {
-  "version": "0.0.18",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.18/ClassFocus.exe",
-  "sha256": "d0269bf6780c8f71970c78de48d36524999710e0318087675d36922b5b25f74d",
-  "notes": "When a newer build is available but not installed, the outgoing camera gets a purple layer and the badge shows UPDATE <version>, so the teacher can ask the student to update."
+  "version": "0.0.19",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.19/ClassFocus.exe",
+  "sha256": "15a403eb3f739021342c19fdeb71691e0809c6570cd87cc2db4e97dcda7e76bf",
+  "notes": "Cache the WebView2 host object at document start so Google pages cannot break reports, and log a raw postMessage round trip plus the previous reaction outcome."
 }
