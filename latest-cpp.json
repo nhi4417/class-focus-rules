@@ -1,6 +1,6 @@
 {
-  "version": "0.0.10",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.10/ClassFocus.exe",
-  "sha256": "3d4b98d1ccbcfad30e5b05d95ea065cf805070de53311183e954835b51f27d12",
-  "notes": "Parse all signed JSON with nlohmann/json instead of hand-rolled string scans. Verification still covers the exact bytes on disk."
+  "version": "0.0.11",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.11/ClassFocus.exe",
+  "sha256": "22ca582b4c4a26180234b9e1aa413de6ead07e1153e71d3f3fb5fa7fbb37a3aa",
+  "notes": "Remove Open data folder from the menu and the data path from About."
 }
