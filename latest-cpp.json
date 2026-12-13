@@ -1,6 +1,6 @@
 {
-  "version": "0.0.8",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.8/ClassFocus.exe",
-  "sha256": "56bd2a8192cdaaea47e5e895af9ec800e694ec1d383d870a3639dee12435866e",
-  "notes": "C++ app moved under cpp/ in the class-focus repo; the Go host was removed. About no longer prints the repository URL."
+  "version": "0.0.9",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.9/ClassFocus.exe",
+  "sha256": "202b05086c049586fcc159f3e9f464788291afa25c744da180b0d66da7b69e8d",
+  "notes": "Fix update check: the descriptor parser rejected pretty-printed JSON, so no release was ever offered. Manual checks now say whether the app is up to date or the check failed."
 }
