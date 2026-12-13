@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.1.0/class-focus.exe",
-  "sha256": "0b85ef6a8dd7134f14a2e609497455743a90b73463be5e0318ff8c18042c2e3f",
-  "notes": "First public build. Watermark, focus layer, false-alert button, signed rules."
+  "version": "0.1.1",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.1.1/class-focus.exe",
+  "sha256": "e6a834aeac1f7c2c9edbc5bc6586e27d8be8c1dca1b45f1979edce9c6e323abe",
+  "notes": "Join a specific Meet link from the command line; Classroom and Docs stay allowed."
 }
