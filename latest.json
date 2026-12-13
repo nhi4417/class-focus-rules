@@ -1,6 +1,6 @@
 {
-  "version": "0.2.1",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.2.1/class-focus.exe",
-  "sha256": "04aa6f7af4e0696e0d058aad48412f9404ce1d38e7f95be0ccd07871f95657bd",
-  "notes": "Native toolbar polish: focus returns to the page after navigation, quieter logs, rules check is a no-op when current."
+  "version": "0.2.2",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.2.2/class-focus.exe",
+  "sha256": "68c5ccd69537c8fb9a0e9e2cb1d91829a9751aac36ec03657a54a32aaa22b6ce",
+  "notes": "Single-instance guard: a second copy would share the WebView2 profile and fail to render."
 }
