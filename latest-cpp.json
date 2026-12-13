@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/cpp-v0.1.0/Class%20Focus.exe",
-  "sha256": "26b66b837efc279941179fddf0ce4a200cf3b783d32ad72a4eb427076599a42f",
-  "notes": "First C++ build: native toolbar, signed rules, reset menu."
+  "version": "0.1.1",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/cpp-v0.1.1/Class%20Focus.exe",
+  "sha256": "21874e601ebb312e9531740c15a8ae6862058c5ae05350cb49a785587c2929a4",
+  "notes": "Fixes: Ed25519 buffer overflow, signed cache re-verification, origin-scoped media permission, native navigation allowlist, DevTools disabled, static CRT."
 }
