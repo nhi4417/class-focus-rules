@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "algo": "sha256",
+  "version": 1,
+  "minApp": "0.1.0",
+  "files": {
+    "automation.js": "sha256:d2b587e5e86bc927f0fc4d7b28474c9f7bd93ecf075ba48910472463ef58c582",
+    "meet.json": "sha256:fc3762de8fbe317c755c572f9375f575f741e5a1b0b5989f1edabdc8d66c947b"
+  }
+}
