@@ -1,6 +1,6 @@
 {
   "version": "0.0.1",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/cpp-v0.0.1/Class%20Focus.exe",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/cpp-v0.0.1/Class.Focus.exe",
   "sha256": "3be2a3a5c99f9f4f930759755ebd6f6509b0929dd6bb6362ac182bbf80380162",
   "notes": "First full C++ release: native toolbar, signed rules, self-update with Restart to update, per-user installer."
 }
