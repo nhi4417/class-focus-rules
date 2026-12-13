@@ -1,6 +1,6 @@
 {
-  "version": "0.0.11",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.11/ClassFocus.exe",
-  "sha256": "22ca582b4c4a26180234b9e1aa413de6ead07e1153e71d3f3fb5fa7fbb37a3aa",
-  "notes": "Remove Open data folder from the menu and the data path from About."
+  "version": "0.0.12",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.12/ClassFocus.exe",
+  "sha256": "5c97651bd1e803174b5aa9e176e4dc59d154e9ed5780fcaa4dba1ed558cf6f55",
+  "notes": "The address pill is display-only: it cannot be focused, edited, selected, or copied. Meet has its own join field."
 }
