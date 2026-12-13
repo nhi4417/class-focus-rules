@@ -1,6 +1,6 @@
 {
-  "version": "0.0.9",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.9/ClassFocus.exe",
-  "sha256": "202b05086c049586fcc159f3e9f464788291afa25c744da180b0d66da7b69e8d",
-  "notes": "Fix update check: the descriptor parser rejected pretty-printed JSON, so no release was ever offered. Manual checks now say whether the app is up to date or the check failed."
+  "version": "0.0.10",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.10/ClassFocus.exe",
+  "sha256": "3d4b98d1ccbcfad30e5b05d95ea065cf805070de53311183e954835b51f27d12",
+  "notes": "Parse all signed JSON with nlohmann/json instead of hand-rolled string scans. Verification still covers the exact bytes on disk."
 }
