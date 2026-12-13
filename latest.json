@@ -1,6 +1,6 @@
 {
-  "version": "0.2.0",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.2.0/class-focus.exe",
-  "sha256": "dafc5b6beebb041b67ff4f349c2a20a93ad124f09d76bb4df7709b95524e77b9",
-  "notes": "Native Win32 toolbar drawn with GDI: Classroom home, pill address bar with lock, refresh. WebView2 is embedded below the toolbar, so Google's layout is untouched."
+  "version": "0.2.1",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.2.1/class-focus.exe",
+  "sha256": "04aa6f7af4e0696e0d058aad48412f9404ce1d38e7f95be0ccd07871f95657bd",
+  "notes": "Native toolbar polish: focus returns to the page after navigation, quieter logs, rules check is a no-op when current."
 }
