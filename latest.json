@@ -1,6 +1,6 @@
 {
-  "version": "0.1.4",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.1.4/class-focus.exe",
-  "sha256": "d7a4108e8a03b35226adbdf5ffa8fae9fd98a09603a410d3ebbd2eb9312eed9a",
-  "notes": "External links are blocked, target=_blank stays in the app, Classroom and Open link buttons, status-only badge."
+  "version": "0.1.5",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.1.5/class-focus.exe",
+  "sha256": "0923dfb3eca880f837ae20391386eeadd7a9e9bc3bae507493451376b4c5a677",
+  "notes": "Blocked-link toast. Status-only badge. Classroom button. External links stay blocked."
 }
