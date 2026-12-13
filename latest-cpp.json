@@ -1,6 +1,6 @@
 {
-  "version": "0.0.16",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.16/ClassFocus.exe",
-  "sha256": "ffd190045ec431c12da34fc30f4e989bb8ebc987be0a2040b8e5327d2a3c7bd6",
-  "notes": "Reaction diagnostics: log the page URL and what the reaction hook returns on the first away tick, and keep injected scripts running even if the rules bundle is malformed."
+  "version": "0.0.17",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.17/ClassFocus.exe",
+  "sha256": "bd85d4d5d124253c83f64cb7fe964071edc5101b7fd8845608308919c8b2e3f7",
+  "notes": "Reaction diagnostics: log the matched button label, the previous click outcome, and whether the report bridge exists."
 }
