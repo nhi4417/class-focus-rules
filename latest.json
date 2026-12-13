@@ -1,6 +1,6 @@
 {
-  "version": "0.1.8",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.1.8/class-focus.exe",
-  "sha256": "2a31397354a821b6841d5063fd21154dec980ce826daa511d42818c68dbe13f0",
-  "notes": "Maximized at launch, amber when restored, reaction repeats every 3s while away, inactive or hidden page also turns red, watermark shows OK/WINDOWED/AWAY."
+  "version": "0.1.9",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.1.9/class-focus.exe",
+  "sha256": "356ba425feeb4549f4d7b58677d8622c87cb5485a27ea2168e65752c3d603b72",
+  "notes": "Browser-style toolbar: Classroom home icon, pill address bar with lock, refresh. No back/forward. Hidden inside a meeting."
 }
