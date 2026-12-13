@@ -1,6 +1,6 @@
 {
-  "version": "0.0.4",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/cpp-v0.0.4/ClassFocus.exe",
-  "sha256": "278dbb98a14121c163e173a19b07fc4fbfb06acc7bac4d09fda74eb5df76cc41",
-  "notes": "The watermark patch now runs only on meet.google.com, so Google account verification and selfie capture use the raw camera."
+  "version": "0.0.5",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/cpp-v0.0.5/ClassFocus.exe",
+  "sha256": "a1396441c51cbe711d8902aaad351330c44b919ac31fbaf0cdc9eb05f205d54d",
+  "notes": "About dialog and Open data folder in the three-dot menu."
 }
