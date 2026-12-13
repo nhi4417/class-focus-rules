@@ -1,6 +1,6 @@
 {
-  "version": "0.3.0",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.3.0/class-focus.exe",
-  "sha256": "c21313db115c4d498e080abb7d52235f5c85c48673fbe89796f7d9f378b66282",
-  "notes": "Toolbar is now HTML/CSS in its own WebView2. No GDI painting, no CSS injected into Google pages."
+  "version": "0.0.22",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.22/ClassFocus.exe",
+  "sha256": "e6ebc94821b1994e9877ec56a3dd328896608b187f2d558b49186c3938bab7f3",
+  "notes": "English, Vietnamese, Japanese and Chinese UI with a Language menu. Translations live in the signed rules (ui.json), so adding a language no longer needs an app update. The update channel is now latest.json."
 }

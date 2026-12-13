@@ -1,6 +1,0 @@
-{
-  "version": "0.0.21",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.21/ClassFocus.exe",
-  "sha256": "fe523ccb004526aefa556f5167de163a6c367c740a27b7e91414d4109d540cb8",
-  "notes": "Match the reaction button and emoji names in Japanese, Chinese, Korean and other common Google UI languages. The build now splits large injected scripts so long assets compile."
-}
