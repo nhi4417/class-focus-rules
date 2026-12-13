@@ -1,6 +1,6 @@
 {
-  "version": "0.0.13",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.13/ClassFocus.exe",
-  "sha256": "9c89213d899cd10a8a4581aa0cf61e4a7f6c1a5ac3e86831868f0e47bbc1d1bf",
-  "notes": "Dim the address pill so it reads as display-only."
+  "version": "0.0.15",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.15/ClassFocus.exe",
+  "sha256": "98e6ba1c2fa7868c0cae2291b253ebb5e59dcf41f6731d071f3a1ce83bcfb70f",
+  "notes": "Lighter camera path: the status badge is rendered once per second instead of every frame, frames are copied only when the video produces one, and the outgoing stream is capped at 720p. Old WebView2 profiles are deleted at startup."
 }
