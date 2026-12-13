@@ -1,6 +1,6 @@
 {
-  "version": "0.2.2",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.2.2/class-focus.exe",
-  "sha256": "68c5ccd69537c8fb9a0e9e2cb1d91829a9751aac36ec03657a54a32aaa22b6ce",
-  "notes": "Single-instance guard: a second copy would share the WebView2 profile and fail to render."
+  "version": "0.3.0",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.3.0/class-focus.exe",
+  "sha256": "c21313db115c4d498e080abb7d52235f5c85c48673fbe89796f7d9f378b66282",
+  "notes": "Toolbar is now HTML/CSS in its own WebView2. No GDI painting, no CSS injected into Google pages."
 }
