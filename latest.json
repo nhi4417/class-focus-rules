@@ -1,6 +1,6 @@
 {
-  "version": "0.0.33",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.33/ClassFocus.exe",
-  "sha256": "205ee8d93756c4464074515802f93e647a16db948ce1544879a09e0c77f32a0e",
-  "notes": "Smaller update row with a crisp drawn arrow. The reminder still survives restarts and failed checks."
+  "version": "0.0.34",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.34/ClassFocus.exe",
+  "sha256": "daeff1161df440b5396a4e152d8539042f1e5d90bfef7eed78dee622fb0f692a",
+  "notes": "Cleans up the downloaded updater file after an update. Same UI as 0.0.33."
 }
