@@ -1,6 +1,6 @@
 {
-  "version": "0.0.38",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.38/ClassFocus.exe",
-  "sha256": "fe9cf534d7da687dea1d9166a9354e268334c184f9e9cdb41996011666e7fc66",
-  "notes": "Check for updates now reports in the banner (available, up to date, or failed) instead of a dialog."
+  "version": "0.0.39",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.39/ClassFocus.exe",
+  "sha256": "e50284c8ea9e8ff797a2a626e7cfb9bc662151112819fa632f5908a3a2d0f77f",
+  "notes": "Lower camera overlay GPU use: capture one frame per camera frame with a 30 fps cap instead of a fixed-rate canvas capture."
 }
