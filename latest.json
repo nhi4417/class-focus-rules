@@ -1,6 +1,6 @@
 {
-  "version": "0.0.42",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.42/ClassFocus.exe",
-  "sha256": "7a10807ca0e46b1a1e401375fd16b767017ecc9cce89a410ad59b0a3529a719e",
-  "notes": "Default camera overlay quality is now Balanced 540p (Saver 360p and HD 720p remain in the Video quality menu)."
+  "version": "0.0.43",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.43/ClassFocus.exe",
+  "sha256": "bbaaf6d118a33dd7773b31c5d8b3187825945d143999509a71fce3b210fbd9bc",
+  "notes": "Move the watermark badge and coloured frame into a 7% safe area so Meet self-view/tile cropping no longer clips them."
 }
