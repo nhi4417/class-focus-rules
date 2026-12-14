@@ -1,6 +1,6 @@
 {
-  "version": "0.0.44",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.44/ClassFocus.exe",
-  "sha256": "2ea294ab7b6114b636a2623d7b715e71e8f8443f0f00a2e28ec238c57b39b019",
-  "notes": "Replace the four-sided frame with a thick coloured bar at the bottom; the badge stays in the 7% safe area."
+  "version": "0.0.45",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.45/ClassFocus.exe",
+  "sha256": "d12c87e971f2c70d52a8ffd09ccd20d0b78013fb7ae8ea3264de6e17374e4432",
+  "notes": "Thinner full-width state bar from the bottom edge; badge moved above it because Meet crops the top of the self-view."
 }
