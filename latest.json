@@ -1,6 +1,6 @@
 {
-  "version": "0.0.26",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.26/ClassFocus.exe",
-  "sha256": "1b476050cf2a7120b81294e2c91b4c178b2e0da2bfdfeb7211bbc95be1572e2f",
-  "notes": "Remove the temporary per-tick reaction diagnostics. The camera frame and session badge remain the app-usage signal."
+  "version": "0.0.27",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.27/ClassFocus.exe",
+  "sha256": "4028611fb83e568d2a993d77247fbb85fa2639248dfebcb872373ddb5226c6da",
+  "notes": "Portable core with tests and CI. Signed rules bytes are now LF-canonical. Camera keeps the mic on camera-off, update asks for confirmation, and the release channel verifies before pruning."
 }
