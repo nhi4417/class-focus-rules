@@ -1,6 +1,6 @@
 {
-  "version": "0.0.39",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.39/ClassFocus.exe",
-  "sha256": "e50284c8ea9e8ff797a2a626e7cfb9bc662151112819fa632f5908a3a2d0f77f",
-  "notes": "Lower camera overlay GPU use: capture one frame per camera frame with a 30 fps cap instead of a fixed-rate canvas capture."
+  "version": "0.0.40",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.40/ClassFocus.exe",
+  "sha256": "be2407a3c22bbf0798a7623e50f7a20f28782c74aaac0d5958878c0cf76d0049",
+  "notes": "Camera overlay now uses MediaStreamTrackProcessor + VideoTrackGenerator (WebCodecs) with the canvas pipeline as fallback, targeting lower GPU 3D use."
 }
