@@ -1,6 +1,6 @@
 {
-  "version": "0.0.28",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.28/ClassFocus.exe",
-  "sha256": "bd9508fb42c05e87795a4710aadfeb0c4e5a90c312bd1438212470ffae831639",
-  "notes": "Obfuscated, hardened build. Same behavior as 0.0.27."
+  "version": "0.0.29",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.29/ClassFocus.exe",
+  "sha256": "024e39f1319c4bf5df9c1e4659e45d403c1f5892be8691cacf5125cf10ff580f",
+  "notes": "The menu button shows a red dot while an update is pending, and Restart to update is the first menu item."
 }
