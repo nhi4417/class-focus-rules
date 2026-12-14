@@ -1,6 +1,6 @@
 {
-  "version": "0.0.47",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.47/ClassFocus.exe",
-  "sha256": "473b590153334abe47b38d4cb2f41695d89aaefe47b76874522c4b03491be860",
-  "notes": "Per-Monitor V2 DPI awareness for sharp text on scaled displays; the bottom state bar is now twice as thick."
+  "version": "0.0.48",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.48/ClassFocus.exe",
+  "sha256": "f1ed4368667c1adc4f38d08dedd313f9615e8cdc9bc3e23cfd2dc9837f282473",
+  "notes": "The bottom state bar is semi-transparent (72%) so the video shows through."
 }
