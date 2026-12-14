@@ -1,6 +1,6 @@
 {
-  "version": "0.0.34",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.34/ClassFocus.exe",
-  "sha256": "daeff1161df440b5396a4e152d8539042f1e5d90bfef7eed78dee622fb0f692a",
-  "notes": "Cleans up the downloaded updater file after an update. Same UI as 0.0.33."
+  "version": "0.0.35",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.35/ClassFocus.exe",
+  "sha256": "c397618dcb5685a9283cb2d4b32851152a46753ca43f789b12cf7227483bbbff",
+  "notes": "Antialiased update badge drawn from the SVG design. Same behavior as 0.0.34."
 }
