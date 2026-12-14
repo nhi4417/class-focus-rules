@@ -1,6 +1,6 @@
 {
-  "version": "0.0.36",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.36/ClassFocus.exe",
-  "sha256": "d4e5ad3a84a9efd4acf93484e27994a4a50126609e4775db4445ee3fe91fa14d",
-  "notes": "Same as 0.0.35; released to review the update menu icon."
+  "version": "0.0.37",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.37/ClassFocus.exe",
+  "sha256": "4df48976c99b746ff80102e2d9ab780fd1021e9f48ca6022a700dc65bf577041",
+  "notes": "Fix: links that open in a new tab (Sign in, Google product menu) now load in the content view."
 }
