@@ -1,6 +1,6 @@
 {
-  "version": "0.0.27",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.27/ClassFocus.exe",
-  "sha256": "4028611fb83e568d2a993d77247fbb85fa2639248dfebcb872373ddb5226c6da",
-  "notes": "Portable core with tests and CI. Signed rules bytes are now LF-canonical. Camera keeps the mic on camera-off, update asks for confirmation, and the release channel verifies before pruning."
+  "version": "0.0.28",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.28/ClassFocus.exe",
+  "sha256": "bd9508fb42c05e87795a4710aadfeb0c4e5a90c312bd1438212470ffae831639",
+  "notes": "Obfuscated, hardened build. Same behavior as 0.0.27."
 }
