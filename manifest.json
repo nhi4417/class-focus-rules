@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "algo": "sha256",
-  "version": 3,
+  "version": 4,
   "minApp": "0.0.8",
   "files": {
     "meet.json": "sha256:fc3762de8fbe317c755c572f9375f575f741e5a1b0b5989f1edabdc8d66c947b",
-    "ui.json": "sha256:fda505fb1039983575aba8a0ee5840b95815a899be9a40e93e9bdc5078d1e3a7"
+    "ui.json": "sha256:e0cf6d20fa8fb822a5dfe171cc1f1c66f1f336a32b931fcdad58dc9dda8fce86"
   }
 }
