@@ -62,7 +62,7 @@ cd ..\class-focus
 
 .\scripts\check.ps1
 
-git -C ..\class-focus-rules add .
+git -C ..\class-focus-rules add -- meet.json ui.json manifest.json manifest.sig latest.json latest.sig
 git -C ..\class-focus-rules commit -m "rules v3"
 git -C ..\class-focus-rules push
 ```
