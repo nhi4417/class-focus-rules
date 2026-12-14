@@ -1,6 +1,6 @@
 {
-  "version": "0.0.40",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.40/ClassFocus.exe",
-  "sha256": "be2407a3c22bbf0798a7623e50f7a20f28782c74aaac0d5958878c0cf76d0049",
-  "notes": "Camera overlay now uses MediaStreamTrackProcessor + VideoTrackGenerator (WebCodecs) with the canvas pipeline as fallback, targeting lower GPU 3D use."
+  "version": "0.0.41",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.41/ClassFocus.exe",
+  "sha256": "1b91b1abd4556d0939867e4de85bd8e227bbadfe50bf6bd0b712479e8ef1b170",
+  "notes": "Add Video quality menu (Saver 360p default, Balanced 540p, HD 720p) to cut camera overlay GPU use; applies on the next camera start."
 }
