@@ -1,6 +1,6 @@
 {
-  "version": "0.0.46",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.46/ClassFocus.exe",
-  "sha256": "2f525ca26ad7056de0d0a4b01cf7b5ecd083db3acadd86436e7fcc519c8ee563",
-  "notes": "Bottom state bar is 1.5x thicker; the badge sits in the bottom-right corner, above the bar and clear of the name label."
+  "version": "0.0.47",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.47/ClassFocus.exe",
+  "sha256": "473b590153334abe47b38d4cb2f41695d89aaefe47b76874522c4b03491be860",
+  "notes": "Per-Monitor V2 DPI awareness for sharp text on scaled displays; the bottom state bar is now twice as thick."
 }
