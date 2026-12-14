@@ -1,6 +1,6 @@
 {
-  "version": "0.0.48",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.48/ClassFocus.exe",
-  "sha256": "f1ed4368667c1adc4f38d08dedd313f9615e8cdc9bc3e23cfd2dc9837f282473",
-  "notes": "The bottom state bar is semi-transparent (72%) so the video shows through."
+  "version": "0.0.49",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.49/ClassFocus.exe",
+  "sha256": "5de45031a262489f8a91cc644f0ac9b6a21edc08be43feac0a65ce5e9a98b212",
+  "notes": "Version bump so an older install can test the purple update indicator. No functional changes."
 }
