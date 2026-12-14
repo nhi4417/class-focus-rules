@@ -1,6 +1,6 @@
 {
-  "version": "0.0.41",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.41/ClassFocus.exe",
-  "sha256": "1b91b1abd4556d0939867e4de85bd8e227bbadfe50bf6bd0b712479e8ef1b170",
-  "notes": "Add Video quality menu (Saver 360p default, Balanced 540p, HD 720p) to cut camera overlay GPU use; applies on the next camera start."
+  "version": "0.0.42",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.42/ClassFocus.exe",
+  "sha256": "7a10807ca0e46b1a1e401375fd16b767017ecc9cce89a410ad59b0a3529a719e",
+  "notes": "Default camera overlay quality is now Balanced 540p (Saver 360p and HD 720p remain in the Video quality menu)."
 }
