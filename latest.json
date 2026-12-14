@@ -1,6 +1,6 @@
 {
-  "version": "0.0.31",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.31/ClassFocus.exe",
-  "sha256": "4760671a4a428a7b1a15a2d3c1d642d4d44ea25343d37a2941a163cc88d513fe",
-  "notes": "Green Update chip and a highlighted Restart row. The reminder survives restarts and failed checks; the banner is shown once per version."
+  "version": "0.0.32",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.32/ClassFocus.exe",
+  "sha256": "909a19892c049b21d8da4ca95ca78ba7894db8d025d780f7e618916e87cdeec0",
+  "notes": "Localized the already-running message. Same behavior as 0.0.31."
 }
