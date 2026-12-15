@@ -1,6 +1,6 @@
 {
-  "version": "0.0.55",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.55/ClassFocus.exe",
-  "sha256": "43ba0ac204b2d126ae41cfbcb8e75972455cfef66a0d7a898a63e8e33a4efc24",
-  "notes": "Local profiles: each profile has its own Google sign-in, rules cache, reaction, and video quality. Switch or manage profiles from the toolbar avatar or menu; switching restarts the app."
+  "version": "0.0.56",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.56/ClassFocus.exe",
+  "sha256": "b2ce19babc333ad68175c924d29bb75816b0c034dc2b0a28874d152e5d439720",
+  "notes": "Modern Chrome-style menus and dialogs: rounded surfaces, smoother hover with delayed submenus, cleaner profile editor with inline validation, updated About dialog, and refreshed confirm and alert dialogs."
 }
