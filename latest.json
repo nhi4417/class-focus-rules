@@ -1,6 +1,6 @@
 {
-  "version": "0.0.53",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.53/ClassFocus.exe",
-  "sha256": "1d4e28045f1e6d2d3552e6509f57f82fcf4b55cd80ccac54ebdf55c7d10b12ba",
-  "notes": "Refresh the app icon with a round focus lens design."
+  "version": "0.0.54",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.54/ClassFocus.exe",
+  "sha256": "5f751986fbf392b59b9d761f21f72ec052ff476663db3178907df3476b4183ee",
+  "notes": "Installed apps entry now shows just Class Focus."
 }
