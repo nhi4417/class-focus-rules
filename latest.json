@@ -1,6 +1,6 @@
 {
-  "version": "0.0.56",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.56/ClassFocus.exe",
-  "sha256": "b2ce19babc333ad68175c924d29bb75816b0c034dc2b0a28874d152e5d439720",
-  "notes": "Modern Chrome-style menus and dialogs: rounded surfaces, smoother hover with delayed submenus, cleaner profile editor with inline validation, updated About dialog, and refreshed confirm and alert dialogs."
+  "version": "0.0.57",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.57/ClassFocus.exe",
+  "sha256": "ab303542b71ea0c006de531fc03fc2a8eb7b966f6152635bd4d17193d3dd04c6",
+  "notes": "Match the UI accent to the app icon's jade teal, show the native app icon crisply in About with a keyboard-only button focus ring, and add a divider between the toolbar shortcuts and the profile button."
 }
