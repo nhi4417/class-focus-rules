@@ -1,6 +1,6 @@
 {
-  "version": "0.0.49",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.49/ClassFocus.exe",
-  "sha256": "5de45031a262489f8a91cc644f0ac9b6a21edc08be43feac0a65ce5e9a98b212",
-  "notes": "Version bump so an older install can test the purple update indicator. No functional changes."
+  "version": "0.0.50",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.50/ClassFocus.exe",
+  "sha256": "d50cc23c1b9a92dbde80442817bd4ea3ed478c5379eca7928f0751475fd90b10",
+  "notes": "Add toolbar back/forward and reload/stop controls with a loading progress bar. Bundle UI translations in the app; signed rules now contain only Meet rules."
 }
