@@ -1,6 +1,6 @@
 {
-  "version": "0.0.54",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.54/ClassFocus.exe",
-  "sha256": "5f751986fbf392b59b9d761f21f72ec052ff476663db3178907df3476b4183ee",
-  "notes": "Installed apps entry now shows just Class Focus."
+  "version": "0.0.55",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.55/ClassFocus.exe",
+  "sha256": "43ba0ac204b2d126ae41cfbcb8e75972455cfef66a0d7a898a63e8e33a4efc24",
+  "notes": "Local profiles: each profile has its own Google sign-in, rules cache, reaction, and video quality. Switch or manage profiles from the toolbar avatar or menu; switching restarts the app."
 }
