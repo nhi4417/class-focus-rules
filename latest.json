@@ -1,6 +1,6 @@
 {
-  "version": "0.0.51",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.51/ClassFocus.exe",
-  "sha256": "6dfad82b00462540cd750913f48b95c24e699eb1de0d04802f43fded5fddd447",
-  "notes": "Refresh the app icon with the new Google-style design."
+  "version": "0.0.52",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.52/ClassFocus.exe",
+  "sha256": "96cec4c3341b147a14322fe36c4d6a664fc9c935212d985ebe418cde695245be",
+  "notes": "Re-render the app icon with clean anti-aliasing for small sizes."
 }
