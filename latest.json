@@ -1,6 +1,6 @@
 {
-  "version": "0.0.57",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.57/ClassFocus.exe",
-  "sha256": "ab303542b71ea0c006de531fc03fc2a8eb7b966f6152635bd4d17193d3dd04c6",
-  "notes": "Match the UI accent to the app icon's jade teal, show the native app icon crisply in About with a keyboard-only button focus ring, and add a divider between the toolbar shortcuts and the profile button."
+  "version": "0.0.58",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.58/ClassFocus.exe",
+  "sha256": "8d3dc14de38ef58de4feea6e253a5f1364ea26f3e77aeea04679dca37c07f57d",
+  "notes": "Keep the Apps & features entry in sync after in-app updates: show the current version and size instead of the originally installed build, and clean up the old versioned display name."
 }
