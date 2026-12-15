@@ -1,6 +1,6 @@
 {
-  "version": "0.0.50",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.50/ClassFocus.exe",
-  "sha256": "d50cc23c1b9a92dbde80442817bd4ea3ed478c5379eca7928f0751475fd90b10",
-  "notes": "Add toolbar back/forward and reload/stop controls with a loading progress bar. Bundle UI translations in the app; signed rules now contain only Meet rules."
+  "version": "0.0.51",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.51/ClassFocus.exe",
+  "sha256": "6dfad82b00462540cd750913f48b95c24e699eb1de0d04802f43fded5fddd447",
+  "notes": "Refresh the app icon with the new Google-style design."
 }
