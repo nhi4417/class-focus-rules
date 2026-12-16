@@ -1,6 +1,6 @@
 {
-  "version": "0.0.58",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.58/ClassFocus.exe",
-  "sha256": "8d3dc14de38ef58de4feea6e253a5f1364ea26f3e77aeea04679dca37c07f57d",
-  "notes": "Keep the Apps & features entry in sync after in-app updates: show the current version and size instead of the originally installed build, and clean up the old versioned display name."
+  "version": "0.0.59",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.59/ClassFocus.exe",
+  "sha256": "593877472d545126a03d07114eba5aea1faa31054b5788269a1bbe1849d77498",
+  "notes": "Make the app icon larger so the focus lens fills nearly the whole frame, including at 128x128 and smaller Windows icon sizes."
 }
