@@ -1,6 +1,6 @@
 {
-  "version": "0.0.64",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.64/ClassFocus.exe",
-  "sha256": "2c8b555e4fd193c282f0e004a2b2f913653d0b9fa0b8a9f626b411fa1f1afa30",
-  "notes": "Random 1-3 reaction waves per trigger."
+  "version": "0.0.65",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.65/ClassFocus.exe",
+  "sha256": "a323f68a6effcbeb6a8b4ae978f2e20d85eb1c33fb002d5f7ed373a7fbc4253d",
+  "notes": "Use a short dash in the window title and remove long dashes from project docs."
 }
