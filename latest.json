@@ -1,6 +1,6 @@
 {
-  "version": "0.0.63",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.63/ClassFocus.exe",
-  "sha256": "d3f4015902ce3605a40bb5ce1017c1f5e99a11ac87d251a5d85a62827c78bea1",
-  "notes": "Reaction waves of 5 with jitter timing and fixed dialog button hover states."
+  "version": "0.0.64",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.64/ClassFocus.exe",
+  "sha256": "2c8b555e4fd193c282f0e004a2b2f913653d0b9fa0b8a9f626b411fa1f1afa30",
+  "notes": "Random 1-3 reaction waves per trigger."
 }
