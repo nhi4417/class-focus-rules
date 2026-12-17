@@ -1,6 +1,6 @@
 {
-  "version": "0.0.61",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.61/ClassFocus.exe",
-  "sha256": "129394a7b74cf4f245bb9ea0b8fa544f0015fa500776bfa945a66ddc1f50f553",
-  "notes": "Remove Reload from the three-dot menu; toolbar Refresh remains"
+  "version": "0.0.62",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.62/ClassFocus.exe",
+  "sha256": "f4bf04692dc97d006d68f6d880464b2e000d1ab8bfa857b796def5a8808a42b4",
+  "notes": "HTML menus and dialogs with transparent floating panels and smoother animations."
 }
