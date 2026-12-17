@@ -1,6 +1,6 @@
 {
-  "version": "0.0.62",
-  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.62/ClassFocus.exe",
-  "sha256": "f4bf04692dc97d006d68f6d880464b2e000d1ab8bfa857b796def5a8808a42b4",
-  "notes": "HTML menus and dialogs with transparent floating panels and smoother animations."
+  "version": "0.0.63",
+  "url": "https://github.com/nhi4417/class-focus-releases/releases/download/v0.0.63/ClassFocus.exe",
+  "sha256": "d3f4015902ce3605a40bb5ce1017c1f5e99a11ac87d251a5d85a62827c78bea1",
+  "notes": "Reaction waves of 5 with jitter timing and fixed dialog button hover states."
 }
